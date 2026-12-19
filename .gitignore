@@ -1,0 +1,18 @@
+﻿# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.bak
+
+# Arduino / PlatformIO build outputs
+build/
+.pio/
+*.elf
+*.bin
+
+# KiCad temporary files
+*-backups/
+*.lck
+~*
+fp-info-cache
