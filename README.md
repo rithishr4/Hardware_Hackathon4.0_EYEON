@@ -140,17 +140,4 @@ Hardware_Hackathon4.0_EYEON/
 └── media/                             # Drop-in folders for team/prototype photos & FirmGen exports
 ```
 
-## Pre-Submission Checklist
-See [`docs/SUBMISSION_CHECKLIST.md`](docs/SUBMISSION_CHECKLIST.md) for full details.
-- [x] Public GitHub repository `Hardware_Hackathon4.0_EYEON`
-- [x] Detailed `README.md` (problem, target users, build steps, wiring/BOM, limitations)
-- [x] KiCad PCB source + Gerber files (`pcb/bramahastra.kicad_pcb`, `pcb/gerbers/`)
-- [x] Dual-MCU firmware source code + Edge Impulse library + 296-image dataset
-- [x] Engineering task plan (`docs/DEVELOPMENT_PLAN.md`)
-- [x] CAD manufacturing files (22 DXFs + 12 individual STLs + combined bed STL)
-- [ ] **Add manually:** Real CraftifAI **FirmGen exported chat file** → `media/firmgen/`
-- [ ] **Add manually:** Real **FirmGen task list screenshots** → `media/firmgen/` and link here
-- [ ] **Add manually:** Original **`.STEP` CAD files** (if available from your CAD software) → `cad/`
-- [ ] **Add manually:** **4–6 project photos** (including 1 team group photo!) → `media/photos/`
-- [ ] **Add manually:** **1–2 min Demo Video link** (YouTube / Drive)
-- [ ] **Submit:** Hackathon feedback form
+
