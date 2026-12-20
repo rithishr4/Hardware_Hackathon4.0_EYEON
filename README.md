@@ -106,7 +106,7 @@ The conveyor belt frame, camera stand, background board, and 3-cup rotary sorter
 - **MCU 1 (ESP32-S CAM Classifier):** [`firmware/esp32_cam_classifier/esp32_cam_classifier.ino`](firmware/esp32_cam_classifier/esp32_cam_classifier.ino)
 - **MCU 2 (BRAMHASTRA Controller & Web Dashboard):** [`firmware/esp32_controller/esp32_controller.ino`](firmware/esp32_controller/esp32_controller.ino)
 - **Firmware Docs & API Reference:** [`firmware/README.md`](firmware/README.md)
-- **Engineering Task Plan:** [`docs/DEVELOPMENT_PLAN.md`](docs/DEVELOPMENT_PLAN.md) *(derived from repo artifacts — see checklist below for real FirmGen exports)*
+- **Engineering Task Plan:** [`docs/DEVELOPMENT_PLAN.md`](docs/DEVELOPMENT_PLAN.md)
 
 ## Build, Fabrication & Setup Steps
 1. **Fabricate PCB:** Upload [`pcb/bramahastra_gerbers.zip`](pcb/bramahastra_gerbers.zip) to your fab (LionCircuits / JLCPCB / PCBWay). Specs: 2-layer, `1.6 mm` FR4, `105.1 × 75.1 mm`, `1 oz` copper.
@@ -118,8 +118,8 @@ The conveyor belt frame, camera stand, background board, and 3-cup rotary sorter
    - **Pull jumpers `J12` & `J13`** before flashing if ESP32-CAM is wired to `J11`.
    - Flash `firmware/esp32_cam_classifier/esp32_cam_classifier.ino` to the **AI-Thinker ESP32-CAM** (PSRAM enabled).
    - Flash `firmware/esp32_controller/esp32_controller.ino` to the **38-pin ESP32 DevKit**.
-6. **Power Up & Open Dashboard:** Connect `+5V` to `J10` and `+12V` to `J9` (common GND). Join Wi-Fi AP **`EYEON-Sorter`** (password `eyeon1234`) and browse to `http://192.168.4.1`.
-
+6. **Power Up & Open Dashboard:** Connect `+5V` to `J10` and `+12V` to `J9` (common GND).
+   
 ## Current Limitations & Future Work
 - **Lighting & Background Sensitivity:** The `96×96` RGB classifier was trained on `240×240` images against a fixed background (`cvbelt_bg_board.dxf`); harsh shadows or glossy reflections may reduce confidence. *Future:* add diffused LED ring lighting and expand dataset augmentation.
 - **No Dedicated Optical Gate / Encoder:** Part arrival timing relies on frame-voting + cooldown (`DISPATCH_COOLDOWN_MS`) rather than an IR break-beam sensor or belt encoder. *Future:* add an IR trigger sensor and closed-loop homing switch for the tri-arm stepper.
