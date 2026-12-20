@@ -36,9 +36,3 @@ Manufacturing files for the **EYEON** benchtop conveyor belt, camera & backgroun
 - **Base & Backdrop:** `cvbelt_base_rear.dxf`, `cvbelt_bg_board.dxf`
 - **Rotary Sorter Hub:** `tri_arm_seg_holder.dxf` (3-arm hub mounting `tri_arm_seg_cup1..3` on the NEMA 17 shaft)
 
-## Fabrication Recommendations
-- **3D Printing:** PLA / PETG, `0.2 mm` layer height, `20–25%` infill, 3 walls. Print `cvbelt_axle_pin.stl` and `cvbelt_drive_pin.stl` horizontally or with higher infill (`50%+`) for shear strength.
-- **Laser Cutting:** `3 mm` or `4 mm` acrylic / MDF / plywood (verify slot kerf against your sheet thickness before cutting).
-
-## Note on `.STEP` Files
-The hackathon checklist asks for `.STEP` CAD files. Because only manufacturing **`.STL`** and **`.DXF`** exports were provided during upload (no native parametric CAD source or FreeCAD/STEP exporter in this environment), please export `.STEP` versions from your original CAD software (Fusion 360 / SolidWorks / Onshape / FreeCAD) and place them directly in this `cad/` folder before final submission.
